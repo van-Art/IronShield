@@ -1,0 +1,658 @@
+fileFormatVersion: 2
+guid: 105d8327732f0ad4fb0e2c25bc466485
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2345688511104119827
+    second: Puzzle_Image_0
+  - first:
+      213: -3155241287035782156
+    second: Puzzle_Image_1
+  - first:
+      213: -6380302025574580202
+    second: Puzzle_Image_2
+  - first:
+      213: 8616416941831027937
+    second: Puzzle_Image_3
+  - first:
+      213: -4847877818420705032
+    second: Puzzle_Image_4
+  - first:
+      213: 254908157513166123
+    second: Puzzle_Image_5
+  - first:
+      213: -3728764604153958239
+    second: Puzzle_Image_6
+  - first:
+      213: -7542536312773550303
+    second: Puzzle_Image_7
+  - first:
+      213: 8520498764749763600
+    second: Puzzle_Image_8
+  - first:
+      213: -7163501894094756732
+    second: Puzzle_Image_9
+  - first:
+      213: -4523727104991688878
+    second: Puzzle_Image_10
+  - first:
+      213: 4274243618567700621
+    second: Puzzle_Image_11
+  - first:
+      213: 8087590768777027520
+    second: Puzzle_Image_12
+  - first:
+      213: 1975483268482694543
+    second: Puzzle_Image_13
+  - first:
+      213: 5779122290886230126
+    second: Puzzle_Image_14
+  - first:
+      213: 8782526234624427088
+    second: Puzzle_Image_15
+  - first:
+      213: -1449198394261113992
+    second: Puzzle_Image_16
+  - first:
+      213: 7950047258129636039
+    second: Puzzle_Image_17
+  - first:
+      213: 1802605568817819880
+    second: Puzzle_Image_18
+  - first:
+      213: 5052165728980996250
+    second: Puzzle_Image_19
+  - first:
+      213: 7299377538866041794
+    second: Puzzle_Image_20
+  - first:
+      213: -5643428863695512754
+    second: Puzzle_Image_21
+  - first:
+      213: -497352421136193469
+    second: Puzzle_Image_22
+  - first:
+      213: 1068490221389887896
+    second: Puzzle_Image_23
+  - first:
+      213: 2026803376346506540
+    second: Puzzle_Image_24
+  - first:
+      213: -3818984532793944752
+    second: Puzzle_Image_25
+  - first:
+      213: 4454537371372871776
+    second: Puzzle_Image_26
+  - first:
+      213: 6261019389278618500
+    second: Puzzle_Image_27
+  - first:
+      213: 3764134069344881551
+    second: Puzzle_Image_28
+  - first:
+      213: 2506849537158569154
+    second: Puzzle_Image_29
+  - first:
+      213: 3045658316039652078
+    second: Puzzle_Image_30
+  - first:
+      213: 1906677179111571909
+    second: Puzzle_Image_31
+  - first:
+      213: 2971108702202312742
+    second: Puzzle_Image_32
+  - first:
+      213: 206248151237604728
+    second: Puzzle_Image_33
+  - first:
+      213: 4127272304114417924
+    second: Puzzle_Image_34
+  - first:
+      213: -8249538543389519172
+    second: Puzzle_Image_35
+  - first:
+      213: -6310072766901448163
+    second: Puzzle_Image_36
+  - first:
+      213: 3714036406863400675
+    second: Puzzle_Image_37
+  - first:
+      213: 8140858851231534248
+    second: Puzzle_Image_38
+  - first:
+      213: 4778157336526409911
+    second: Puzzle_Image_39
+  - first:
+      213: 6658821667518340179
+    second: Puzzle_Image_40
+  - first:
+      213: -3999739913388248429
+    second: Puzzle_Image_41
+  - first:
+      213: 8551565308305014206
+    second: Puzzle_Image_42
+  - first:
+      213: 905535078820694431
+    second: Puzzle_Image_43
+  - first:
+      213: 27852205019860022
+    second: Puzzle_Image_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Puzzle_Image_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1560
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 314731ad54f8d8020800000000000000
+      internalID: 2345688511104119827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_1
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1560
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fbf59144c45634d0800000000000000
+      internalID: -3155241287035782156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_2
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1560
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6100cedac1d9477a0800000000000000
+      internalID: -6380302025574580202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_3
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1560
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ecfe7e8e89a39770800000000000000
+      internalID: 8616416941831027937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_4
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1560
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8c98e2fc0e8bcb0800000000000000
+      internalID: -4847877818420705032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_5
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1560
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2debe26e9d998300800000000000000
+      internalID: 254908157513166123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a07a5e2954c04cc0800000000000000
+      internalID: -3728764604153958239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_7
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 960
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12fd5a38f27835790800000000000000
+      internalID: -7542536312773550303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_8
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 960
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0147016ab74ee3670800000000000000
+      internalID: 8520498764749763600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_9
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 960
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 484e4ae2bf0269c90800000000000000
+      internalID: -7163501894094756732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_10
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 960
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2570a2e6a2e7831c0800000000000000
+      internalID: -4523727104991688878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_11
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 960
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d804538dce9215b30800000000000000
+      internalID: 4274243618567700621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cfdead44f4ec3070800000000000000
+      internalID: 8087590768777027520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_13
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 360
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8d73ade0935a6b10800000000000000
+      internalID: 1975483268482694543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_14
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 360
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e60c0ddba11933050800000000000000
+      internalID: 5779122290886230126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_15
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 360
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 054865d141dc1e970800000000000000
+      internalID: 8782526234624427088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_16
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 360
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 873fff41db963ebe0800000000000000
+      internalID: -1449198394261113992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puzzle_Image_17
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 360
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca92603cdd345e60800000000000000
+      internalID: 7950047258129636039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Puzzle_Image_0: 2345688511104119827
+      Puzzle_Image_1: -3155241287035782156
+      Puzzle_Image_10: -4523727104991688878
+      Puzzle_Image_11: 4274243618567700621
+      Puzzle_Image_12: 8087590768777027520
+      Puzzle_Image_13: 1975483268482694543
+      Puzzle_Image_14: 5779122290886230126
+      Puzzle_Image_15: 8782526234624427088
+      Puzzle_Image_16: -1449198394261113992
+      Puzzle_Image_17: 7950047258129636039
+      Puzzle_Image_2: -6380302025574580202
+      Puzzle_Image_3: 8616416941831027937
+      Puzzle_Image_4: -4847877818420705032
+      Puzzle_Image_5: 254908157513166123
+      Puzzle_Image_6: -3728764604153958239
+      Puzzle_Image_7: -7542536312773550303
+      Puzzle_Image_8: 8520498764749763600
+      Puzzle_Image_9: -7163501894094756732
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
